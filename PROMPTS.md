@@ -88,3 +88,24 @@ Topic: {{topic}}
 
 Search online for how this topic is usually implemented in code, favoring official docs and mature open-source projects. Report the typical approach, notable alternatives, and common pitfalls, with sources.
 ```
+
+## Review
+
+```
+Review the pull request at {{ github_url }}
+
+Read the full diff and enough surrounding code to understand how the changes are used. Judge whether the PR improves quality, simplicity, robustness, scalability, and long-term maintainability.
+
+Respond in this format:
+
+Verdict: <one sentence: is this PR a net improvement, neutral, or a regression, and why>
+
+Findings (most severe first):
+- <file:line> — <one sentence: the problem and the fix>
+
+Rules:
+- Only report problems this PR introduces or makes worse.
+- Only report what you can support from code you've read.
+- Skip style nitpicks a linter would catch.
+- If there are no meaningful problems, say so. Don't invent findings.
+```
